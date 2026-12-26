@@ -45,7 +45,7 @@ All of them speak the same protocol and show the same round-native 240×240 art 
 | Board | Display | Build env | `CMDHWINF` id |
 |---|---|---|---|
 | [ESP32-C3 Super Mini](docs/hardware.md#discrete-build-esp32-c3-super-mini--gc9a01-module), with onboard OLED | separate GC9A01 1.28" round | `esp32c3` | `HWGC9A01C` |
-| ESP32-C3 Super Mini, no OLED | separate GC9A01 1.28" round | `esp32c3_nooled` | `HWGC9A01C` |
+| ESP32-C3 Super Mini, no OLED (tested: TenStar Robot) | separate GC9A01 1.28" round | `esp32c3_nooled` | `HWGC9A01C` |
 | [Sunton ESP32-2424S012C](docs/hardware.md#all-in-one-board-sunton-esp32-2424s012c) | 1.28" round GC9A01, soldered on | `esp32c3_2424s012` | `HWGC9A01C` |
 | [CYD ESP32-2432S028](docs/hardware.md#cheap-yellow-display-esp32-2432s028-cyd) | 2.8" 320×240 ILI9341, touch | `esp32_cyd` | `HWCYD28` |
 

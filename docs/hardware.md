@@ -14,6 +14,13 @@ The Super Mini is sold both with and without the built-in 0.42" OLED — the
 firmware has a build-time flag for each variant (see
 [Build & flash](flashing.md#build--flash-the-firmware)). The pin tables below are board-specific.
 
+**Tested and compatible:** the **TenStar Robot ESP32-C3 Super Mini** (no OLED), with the `esp32c3_nooled`
+build and the pins below.
+
+![A finished TenStar Robot Super Mini build in a blue 3D-printed case, showing the WiFi setup screen](hw-tenstar-case.jpg)
+
+The case in this photo is the [round display case for the 1.28" GC9A01](https://makerworld.com/en/models/3037776-round-display-case-tft1-28-gc9a01-diy-bambuhelper) on MakerWorld.
+
 ## Reference build: Super Mini + GC9A01 module
 
 | Component | Detail |
