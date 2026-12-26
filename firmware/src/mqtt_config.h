@@ -43,11 +43,11 @@ class MqttConfigStore {
 
   void load() {
     cfg.enabled = _prefs.getBool("enabled", false);
-    _prefs.getString("host", cfg.host, sizeof(cfg.host));
+    if (_prefs.isKey("host")) _prefs.getString("host", cfg.host, sizeof(cfg.host));
     cfg.port = _prefs.getUShort("port", 1883);
-    _prefs.getString("username", cfg.username, sizeof(cfg.username));
-    _prefs.getString("password", cfg.password, sizeof(cfg.password));
-    _prefs.getString("topicPrefix", cfg.topicPrefix, sizeof(cfg.topicPrefix));
+    if (_prefs.isKey("username")) _prefs.getString("username", cfg.username, sizeof(cfg.username));
+    if (_prefs.isKey("password")) _prefs.getString("password", cfg.password, sizeof(cfg.password));
+    if (_prefs.isKey("topicPrefix")) _prefs.getString("topicPrefix", cfg.topicPrefix, sizeof(cfg.topicPrefix));
     cfg.durationMs = _prefs.getUShort("durationMs", 8000);
   }
 

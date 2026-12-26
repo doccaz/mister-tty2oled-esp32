@@ -654,3 +654,11 @@ prior marquee content (verified by pushing a real `CMDCORC` picture over
 WS first, then triggering notifications, confirming revert restored that
 exact picture) after the configured duration - repeated successfully
 multiple times after all fixes landed.
+
+## No core logs on the protocol link (v0.7.2, 2026-12-26)
+
+Arduino core logs (`log_e` etc.) go out on the same serial port as the protocol. On a board with no saved WiFi
+settings, `Preferences::getString()` logged an error per missing key at boot, and one came back to the firmware
+(probably host echo while the port opens; not confirmed) and was drawn as a corename (`[   550][E][Pref` on the
+OLED, TenStar). Fix: `-DCORE_DEBUG_LEVEL=0` for all envs, and `isKey()` guards before every string read.
+Owner confirmed it fixed on the TenStar.

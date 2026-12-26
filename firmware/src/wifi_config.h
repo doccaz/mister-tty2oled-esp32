@@ -35,8 +35,8 @@ class WifiConfigStore {
 
   void load() {
     cfg.configured = _prefs.getBool("configured", false);
-    _prefs.getString("wifiSsid", cfg.wifiSsid, sizeof(cfg.wifiSsid));
-    _prefs.getString("wifiPass", cfg.wifiPass, sizeof(cfg.wifiPass));
+    if (_prefs.isKey("wifiSsid")) _prefs.getString("wifiSsid", cfg.wifiSsid, sizeof(cfg.wifiSsid));
+    if (_prefs.isKey("wifiPass")) _prefs.getString("wifiPass", cfg.wifiPass, sizeof(cfg.wifiPass));
   }
 
   void save() {
